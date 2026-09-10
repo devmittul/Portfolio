@@ -834,7 +834,7 @@ nav {
   overflow-x: auto;
   overflow-y: hidden;
   scrollbar-width: thin;
-  scroll-snap-type: x mandatory;
+  
   /* Adds snap points for better scrolling */
 }
 
@@ -867,7 +867,7 @@ nav {
   text-align: center;
   margin: 0;
   /* Remove any margin that might affect spacing */
-  scroll-snap-align: center;
+  
   /* Align with snap points */
   position: relative;
   overflow: hidden;
@@ -1488,7 +1488,7 @@ nav {
   /* Updated padding-left */
   justify-content: flex-start;
   /* Changed from center */
-  scroll-snap-type: x mandatory;
+  
   /* Added for smoother scrolling */
   scroll-padding: 1rem;
   /* Added to ensure padding is respected on snap */
@@ -1522,7 +1522,7 @@ nav {
   border: 1px solid var(--glass-border);
   box-shadow: 0 4px 30px var(--glass-shadow);
   overflow: hidden;
-  scroll-snap-align: start;
+  
   transition: all 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
   position: relative;
   /* Remove disappearing animation */
@@ -2328,7 +2328,7 @@ footer {
     margin-left: 0;
     padding: 1rem 1rem 1.5rem 8px;
     justify-content: flex-start;
-    scroll-snap-type: x mandatory;
+    
     scroll-padding: 8px;
   }
 
@@ -2340,7 +2340,7 @@ footer {
     margin-left: 0 !important;
     height: auto;
     padding: 1.5rem;
-    scroll-snap-align: center;
+    
   }
 
   .projects-grid {
@@ -2356,7 +2356,7 @@ footer {
     /* Updated padding-left */
     justify-content: flex-start;
     /* Changed from center */
-    scroll-snap-type: x mandatory;
+    
     /* Added for smoother scrolling */
     scroll-padding: 1rem;
     /* Added to ensure padding is respected on snap */
