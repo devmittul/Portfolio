@@ -9,12 +9,12 @@ This is the primary version of the portfolio with full features and styling.
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="Mittul Dall - Machine Learning & Data Science student at IIT Madras, based in Jaipur. Building smart websites, AI automations, and scalable apps.">
-    <title>Mittul Dall | ML & Dev Portfolio - Jaipur</title>
+        content="Software developer and IIT Madras Data Science & Applications student building web applications, Android apps, automation systems and practical software projects.">
+    <title>Mittul Dall — Software Developer</title>
 
     <!-- Favicon -->
-    <link rel="icon" type="image/png" href="favicon.png">
-    <link rel="apple-touch-icon" href="favicon.png">
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+    <link rel="apple-touch-icon" href="assets/images/favicon.png">
 
     <!-- Canonical -->
     <link rel="canonical" href="https://portfolio.mittul.codes/">
@@ -22,18 +22,18 @@ This is the primary version of the portfolio with full features and styling.
     <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://portfolio.mittul.codes/">
-    <meta property="og:title" content="Mittul Dall | ML & Dev Portfolio">
+    <meta property="og:title" content="Mittul Dall — Software Developer">
     <meta property="og:description"
-        content="Machine Learning & Data Science student at IIT Madras. Building smart websites, AI automations, and scalable apps.">
-    <meta property="og:image" content="https://portfolio.mittul.codes/web3.webp">
+        content="Software developer and IIT Madras Data Science & Applications student building web applications, Android apps, automation systems and practical software projects.">
+    <meta property="og:image" content="https://portfolio.mittul.codes/assets/images/web3.webp">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@immittul">
-    <meta name="twitter:title" content="Mittul Dall | ML & Dev Portfolio">
+    <meta name="twitter:title" content="Mittul Dall — Software Developer">
     <meta name="twitter:description"
-        content="Machine Learning & Data Science student at IIT Madras. Building smart websites, AI automations, and scalable apps.">
-    <meta name="twitter:image" content="https://portfolio.mittul.codes/web3.webp">
+        content="Software developer and IIT Madras Data Science & Applications student building web applications, Android apps, automation systems and practical software projects.">
+    <meta name="twitter:image" content="https://portfolio.mittul.codes/assets/images/web3.webp">
 
     <!-- JSON-LD Structured Data -->
     <script type="application/ld+json">
@@ -42,14 +42,14 @@ This is the primary version of the portfolio with full features and styling.
       "@type": "Person",
       "name": "Mittul Dall",
       "url": "https://portfolio.mittul.codes/",
-      "image": "https://portfolio.mittul.codes/web3.webp",
+      "image": "https://portfolio.mittul.codes/assets/images/web3.webp",
       "sameAs": [
         "https://github.com/devmittul",
         "https://www.linkedin.com/in/immittul",
         "https://x.com/immittul",
         "https://www.instagram.com/immittul/"
       ],
-      "jobTitle": "Machine Learning & Data Science Student",
+      "jobTitle": "Software Developer",
       "worksFor": {
         "@type": "Organization",
         "name": "IIT Madras"
@@ -64,10 +64,10 @@ This is the primary version of the portfolio with full features and styling.
     </script>
 
     <!-- Preload critical assets -->
-    <link rel="preload" href="styles.css" as="style">
-    <link rel="preload" href="web3.webp" as="image" fetchpriority="high">
+    <link rel="preload" href="assets/css/styles.css" as="style">
+    <link rel="preload" href="assets/images/web3.webp" as="image" fetchpriority="high">
 
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
     <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" as="style"
         onload="this.onload=null;this.rel='stylesheet'">
     <noscript>
@@ -97,14 +97,16 @@ This is the primary version of the portfolio with full features and styling.
     <nav>
         <div class="logo">
             <div class="glass-effect">
-                <span>Crafting Dreams</span>
+                <span>Mittul Dall</span>
             </div>
         </div>
         <div class="menu-items">
             <div class="glass-effect">
                 <a href="#home" class="active">Home</a>
                 <a href="#about">About</a>
+                <a href="#experience">Experience</a>
                 <a href="#projects">Projects</a>
+                <a href="#approach">Approach</a>
                 <a href="#contact">Contact</a>
             </div>
         </div>
@@ -114,10 +116,6 @@ This is the primary version of the portfolio with full features and styling.
                     aria-label="GitHub profile"><i class="fab fa-github"></i></a>
                 <a href="https://www.linkedin.com/in/immittul" target="_blank" rel="noopener noreferrer"
                     aria-label="LinkedIn profile"><i class="fab fa-linkedin"></i></a>
-                <a href="https://x.com/immittul" target="_blank" rel="noopener noreferrer"
-                    aria-label="Twitter / X profile"><i class="fab fa-twitter"></i></a>
-                <a href="https://www.instagram.com/immittul/" target="_blank" rel="noopener noreferrer"
-                    aria-label="Instagram profile"><i class="fab fa-instagram"></i></a>
             </div>
         </div>
 
@@ -135,13 +133,12 @@ This is the primary version of the portfolio with full features and styling.
                 <div class="animated-text">
                     <div class="greeting">Hello, I'm</div>
                     <h1 class="name">Mittul Dall</h1>
-                    <h2 class="profession"><span>Self-made</span> Developer</h2>
-                    <p class="description">Machine Learning and Data Science student, actively exploring the development
-                        side. I build smart, scalable websites, apps, and automations-blending creativity with code to
-                        create smooth, user-friendly experiences.</p>
+                    <h2 class="profession">Software Developer</h2>
+                    <p class="description">I build software that solves actual problems. Data Science & Applications student at IIT Madras building full-stack web applications, Android apps, automation systems, and practical software projects.</p>
                     <div class="cta-buttons">
                         <a href="#projects" class="cta-primary">View My Work</a>
-                        <a href="#contact" class="cta-secondary">Contact Me</a>
+                        <a href="https://github.com/devmittul" target="_blank" class="cta-secondary"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="assets/resume.pdf" target="_blank" class="cta-secondary"><i class="fas fa-file-pdf"></i> Resume</a>
                     </div>
                 </div>
                 <div class="hero-image">
@@ -149,7 +146,7 @@ This is the primary version of the portfolio with full features and styling.
                         <div class="profile-image">
                             <!-- Profile image updated -->
                             <div class="profile-pic-container" style="border-radius: 50%; overflow: hidden;">
-                                <img src="web3.webp" alt="Mittul Dall - ML developer and student, profile photo"
+                                <img src="assets/images/web3.webp" alt="Mittul Dall - ML developer and student, profile photo"
                                     style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover;"
                                     width="300" height="300" loading="eager" fetchpriority="high">
                             </div>
@@ -178,78 +175,83 @@ This is the primary version of the portfolio with full features and styling.
                 </div>
                 <div class="about-content">
                     <div class="about-text">
-                        <p>I'm a Machine Learning and Data Science student pursuing my Bachelor's at IIT Madras, with a
-                            growing interest in AI, deep learning, and workflow automation. I'm also exploring the
-                            development side-gradually learning to build websites, apps, and scalable, data-driven
-                            systems
-                            to tackle real-world problems.</p>
-                        <p>I love bringing ideas to life through simple, practical digital solutions. I'm always
-                            learning
-                            and improving, and I care about the little details that make systems work smoothly and feel
-                            good
-                            to use. For me, it's about building things that are useful, easy to navigate, and actually
-                            make
-                            a difference.</p>
-                        <div class="stats">
-                            <div class="stat-item">
-                                <span class="stat-number">3+</span>
-                                <span class="stat-label">Years Experience</span>
-                            </div>
-                            <div class="stat-item">
-                                <span class="stat-number">20+</span>
-                                <span class="stat-label">Projects Completed</span>
-                            </div>
-                            <div class="stat-item">
-                                <span class="stat-number">15+</span>
-                                <span class="stat-label">Happy Clients</span>
-                            </div>
-                        </div>
+                        <p>I am a Data Science & Applications student at IIT Madras who enjoys building software. My work has taken me across frontend development, backend APIs, databases, Android development, automation, and Linux/server deployment.</p>
+                        <p>I learn by building and have worked on both personal and freelance projects. I also use AI-assisted development tools such as ChatGPT and GitHub Copilot to accelerate development, debugging, and exploration, while remaining responsible for understanding, integrating, testing, and shipping the resulting code.</p>
                     </div>
                 </div>
-                <div class="about-cards">
-                    <div class="about-card glass-card chatbot-card">
-                        <div class="card-icon"><i class="fas fa-comment-dots"></i></div>
-                        <div class="chat-bubble">AI for your business</div>
-                        <h3>Business AI Chatbots</h3>
-                        <p>Smart AI agents for 24/7 customer engagement</p>
-                        <div class="tech-tags">
-                            <span>GPT</span>
-                            <span>Custom AI</span>
-                        </div>
-                    </div>
-                    <div class="about-card glass-card automation-card">
-                        <div class="card-icon"><i class="fas fa-robot"></i></div>
-                        <div class="chat-bubble">Smart automation</div>
-                        <h3>AI Automation</h3>
-                        <p>Streamlined processes with AI-powered systems</p>
-                        <div class="tech-tags">
-                            <span>Python</span>
-                            <span>RPA</span>
-                        </div>
-                    </div>
-                    <div class="about-card glass-card prompt-card">
-                        <div class="card-icon"><i class="fas fa-brain"></i></div>
-                        <div class="chat-bubble">Creative AI</div>
-                        <h3>Prompt Engineering</h3>
-                        <p>AI solutions for creative workflows</p>
-                        <div class="tech-tags">
-                            <span>GPT-4</span>
-                            <span>DALL-E</span>
-                        </div>
-                    </div>
-                    <div class="about-card glass-card dev-card">
-                        <div class="card-icon"><i class="fas fa-laptop-code"></i></div>
-                        <div class="chat-bubble">Full-stack solutions for web & mobile</div>
-                        <h3>Development Studio</h3>
-                        <p>Digital experiences for all platforms</p>
-                        <div class="tech-tags">
-                            <span>React</span>
-                            <span>Node.js</span>
-                            <span>React Native</span>
-                            <span>Flutter</span>
-                        </div>
-                    </div>
+            </div>
+        </section>
 
+        <!-- Experience Section -->
+        <section id="experience" class="experience" style="padding: 5rem 0;">
+            <div class="container">
+                <div class="section-title">
+                    <span class="subtitle">Experience</span>
+                    <h2>What I've Done</h2>
+                </div>
+                <div class="projects-grid">
+                    <div class="project-card glass-card">
+                        <div class="project-image">
+                            <img src="assets/images/coolpoint.png" alt="Cool Point Electronics Preview">
+                        </div>
+                        <div class="project-info">
+                            <h3>Freelance Web Development — Cool Point Electronics</h3>
+                            <p style="color: rgba(255,255,255,0.7); font-size: 0.9rem; margin-bottom: 1rem; font-family: monospace;">Remote</p>
+                            <p>Built a database-backed electronics product catalog featuring categories, pricing, stock status, and dynamic SEO metadata. Configured Cloudflare/Wrangler deployment.</p>
+                            <div class="project-tech" style="margin-top: 1rem;">
+                                <span>Astro</span>
+                                <span>TypeScript</span>
+                                <span>Tailwind CSS</span>
+                                <span>Drizzle ORM</span>
+                                <span>Cloudflare</span>
+                            </div>
+                            <div class="project-links" style="margin-top: 1rem;">
+                                <a href="https://github.com/devmittul/Cool-Point-Electronics" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fab fa-github"></i> Code</a>
+                                <a href="https://coolpointelectronics.com" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fas fa-external-link-alt"></i> Live Site</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card glass-card">
+                        <div class="project-image">
+                            <img src="assets/images/lakhdata.png" alt="Lakhdata Traders Preview">
+                        </div>
+                        <div class="project-info">
+                            <h3>Freelance Web Development — Lakhdata Traders</h3>
+                            <p style="color: rgba(255,255,255,0.7); font-size: 0.9rem; margin-bottom: 1rem; font-family: monospace;">2026</p>
+                            <p>Business website for a construction-material supplier, built and customized in WordPress with a focus on clear product presentation and direct customer enquiries through WhatsApp and contact channels.</p>
+                            <div class="project-tech" style="margin-top: 1rem;">
+                                <span>WordPress</span>
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="project-links" style="margin-top: 1rem;">
+                                <a href="https://lakhdatatraders.com/" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fas fa-external-link-alt"></i> Live Site</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card glass-card">
+                        <div class="project-image">
+                            <img src="assets/images/bytebuff.png" alt="ByteBuff Preview">
+                        </div>
+                        <div class="project-info">
+                            <h3>ByteBuff</h3>
+                            <p style="color: rgba(255,255,255,0.7); font-size: 0.9rem; margin-bottom: 1rem; font-family: monospace;">Full-Stack Project</p>
+                            <p>Full-stack blogging platform featuring REST APIs, JWT authentication, role-based access control, and a draft/publish workflow.</p>
+                            <div class="project-tech" style="margin-top: 1rem;">
+                                <span>Node.js</span>
+                                <span>Express</span>
+                                <span>MongoDB</span>
+                                <span>Vanilla JavaScript</span>
+                            </div>
+                            <div class="project-links" style="margin-top: 1rem;">
+                                <a href="https://github.com/devmittul/bytebuff" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View ByteBuff Source Code"><i class="fab fa-github"></i> Code</a>
+                                <a href="https://bytebuff.mittul.codes/" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fas fa-external-link-alt"></i> Live Site</a>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
@@ -261,48 +263,271 @@ This is the primary version of the portfolio with full features and styling.
                 <h2>Featured Projects</h2>
             </div>
             <div class="projects-grid">
+                <!-- HabitTracker -->
                 <div class="project-card glass-card">
                     <div class="project-image">
-                        <img src="p1.webp" alt="Screenshot of American Affairs website – news and politics platform"
-                            style="width: 100%; height: 100%; object-fit: cover; border-radius: 10px 10px 0 0;"
-                            width="400" height="250" loading="lazy">
+                        <img src="assets/images/habittracker.png" alt="HabitTracker Preview">
                     </div>
                     <div class="project-info">
-                        <h3>American Affairs Website</h3>
-                        <p>Developed and designed a comprehensive website for American Affairs that delivers news,
-                            insights,
-                            and analysis on U.S. politics, economics, and culture with responsive layout and clean
-                            navigation.</p>
+                        <h3>HabitTracker</h3>
+                        <p>A full-stack Progressive Web App for building and tracking daily habits, with Google authentication, cloud synchronization, habit history, streak tracking and an offline-capable frontend.</p>
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>React Router</span>
+                            <span>Firebase Auth</span>
+                            <span>Cloudflare Workers</span>
+                            <span>Cloudflare D1</span>
+                            <span>PWA</span>
+                        </div>
                         <div class="project-links">
-                            <a href="https://theamericanaffairs.com/" target="_blank" rel="noopener noreferrer"
-                                class="project-link" aria-label="View American Affairs Website Live Demo"><i
-                                    class="fas fa-globe"></i> Live Demo</a>
-                            <a href="#" class="project-link" aria-label="View American Affairs Website Source Code"><i
-                                    class="fab fa-github"></i> Code</a>
+                            <a href="https://github.com/devmittul/HabitTracker" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View HabitTracker Source Code"><i class="fab fa-github"></i> Code</a>
+                            <a href="https://www.habittracker.mittul.codes/" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fas fa-external-link-alt"></i> Live Site</a>
                         </div>
                     </div>
                 </div>
+
+                <!-- KrishiMitra -->
                 <div class="project-card glass-card">
                     <div class="project-image">
-                        <img src="Author Logo Pen Writing.webp" alt="Logo for personal blog website project"
-                            style="width: 100%; height: 100%; object-fit: cover; border-radius: 10px 10px 0 0;"
-                            width="400" height="250" loading="lazy">
+                        <img src="assets/images/krishimitra.png" alt="KrishiMitra Preview">
                     </div>
                     <div class="project-info">
-                        <h3>Personal Blog Website</h3>
-                        <p>Designed and developed a responsive blog website with dynamic content management, clean
-                            interface, and optimized reading experience</p>
+                        <h3>KrishiMitra</h3>
+                        <p>A full-stack AI-powered agriculture platform for farmers, combining a React frontend with a FastAPI backend for smarter decisions on crops, weather, logistics, and digital farm records.</p>
                         <div class="project-tech">
-                            <span>WordPress</span>
+                            <span>React 19</span>
+                            <span>TypeScript</span>
+                            <span>FastAPI</span>
+                            <span>MongoDB</span>
+                            <span>Earth Engine</span>
+                            <span>Gemini AI</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/devmittul/hackthon-farmer" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View KrishiMitra Source Code"><i class="fab fa-github"></i> Code</a>
+                            <a href="https://hackthon-farmer.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fas fa-external-link-alt"></i> Live Site</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portfolio Website -->
+                <div class="project-card glass-card">
+                    <div class="project-image">
+                        <img src="assets/images/portfolio.png" alt="Portfolio Preview">
+                    </div>
+                    <div class="project-info">
+                        <h3>Personal Portfolio</h3>
+                        <p>A modern, responsive portfolio website designed with a glassmorphism UI to showcase projects and experience, featuring dynamic content sections and smooth animations.</p>
+                        <div class="project-tech">
+                            <span>HTML5</span>
                             <span>CSS3</span>
                             <span>JavaScript</span>
                         </div>
                         <div class="project-links">
-                            <a href="#" class="project-link" aria-label="View Personal Blog Website Live Demo"><i
-                                    class="fas fa-globe"></i> Live Demo</a>
-                            <a href="#" class="project-link" aria-label="View Personal Blog Website Source Code"><i
-                                    class="fab fa-github"></i> Code</a>
+                            <a href="https://github.com/devmittul/Portfolio" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Portfolio Source Code"><i class="fab fa-github"></i> Code</a>
+                            <a href="https://portfolio.mittul.codes/" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fas fa-external-link-alt"></i> Live Site</a>
                         </div>
+                    </div>
+                </div>
+
+                <!-- RuralConnectAI -->
+                <div class="project-card glass-card">
+                    <div class="project-image">
+                        <img src="assets/images/ruralconnect.png" alt="RuralConnectAI Preview">
+                    </div>
+                    <div class="project-info">
+                        <h3>RuralConnectAI</h3>
+                        <p>A mobile-first, AI-powered platform designed to make passenger and cargo transport between villages and cities safer, faster, and more affordable using local, real-time data.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/devmittul/RuralConnectAI" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View RuralConnectAI Source Code"><i class="fab fa-github"></i> Code</a>
+                            <a href="https://devmittul.github.io/RuralConnectAI/" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fas fa-external-link-alt"></i> Live Site</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cool Point Electronics -->
+                <div class="project-card glass-card">
+                    <div class="project-image">
+                        <img src="assets/images/coolpoint.png" alt="Cool Point Electronics Preview">
+                    </div>
+                    <div class="project-info">
+                        <h3>Cool Point Electronics</h3>
+                        <p>A database-backed product catalog and business website built for a local electronics retailer. Features dynamic category data and SEO optimization.</p>
+                        <div class="project-tech">
+                            <span>Astro</span>
+                            <span>TypeScript</span>
+                            <span>Tailwind CSS</span>
+                            <span>Drizzle ORM</span>
+                            <span>Cloudflare</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/devmittul/Cool-Point-Electronics" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Cool Point Electronics Source Code"><i class="fab fa-github"></i> Code</a>
+                            <a href="https://coolpointelectronics.com" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fas fa-external-link-alt"></i> Live Site</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lakhdata Traders -->
+                <div class="project-card glass-card">
+                    <div class="project-image">
+                        <img src="assets/images/lakhdata.png" alt="Lakhdata Traders Preview">
+                    </div>
+                    <div class="project-info">
+                        <h3>Lakhdata Traders</h3>
+                        <p>Business website for a construction-material supplier, built and customized in WordPress with a focus on clear product presentation and direct customer enquiries through WhatsApp and contact channels.</p>
+                        <div class="project-tech">
+                            <span>WordPress</span>
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://lakhdatatraders.com/" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fas fa-external-link-alt"></i> Live Site</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ByteBuff -->
+                <div class="project-card glass-card">
+                    <div class="project-image">
+                        <img src="assets/images/bytebuff.png" alt="ByteBuff Preview">
+                    </div>
+                    <div class="project-info">
+                        <h3>ByteBuff</h3>
+                        <p>Full-stack blogging platform featuring REST APIs, JWT authentication, role-based access control, and a draft/publish workflow.</p>
+                        <div class="project-tech">
+                            <span>Node.js</span>
+                            <span>Express</span>
+                            <span>MongoDB</span>
+                            <span>Vanilla JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/devmittul/bytebuff" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View ByteBuff Source Code"><i class="fab fa-github"></i> Code</a>
+                            <a href="https://bytebuff.mittul.codes/" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fas fa-external-link-alt"></i> Live Site</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Telegram Food Ordering Bot -->
+                <div class="project-card glass-card">
+                    <div class="project-info">
+                        <h3>Telegram Food Ordering Bot</h3>
+                        <p>An automated ordering workflow enabling customers to select products through inline menus, automatically recording orders in Google Sheets.</p>
+                        <div class="project-tech">
+                            <span>n8n</span>
+                            <span>Telegram Bot API</span>
+                            <span>Google Sheets</span>
+                            <span>Azure VM</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MoveOnBuddy -->
+                <div class="project-card glass-card">
+                    <div class="project-info">
+                        <h3>MoveOnBuddy</h3>
+                        <p>Android application architecture integrating a Room database, CameraX, and Kotlin Coroutines for task management, cycle tracking, and mood journaling.</p>
+                        <div class="project-tech">
+                            <span>Kotlin</span>
+                            <span>Android</span>
+                            <span>Room</span>
+                            <span>CameraX</span>
+                            <span>Kotlin Coroutines</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- n8n Automation Server -->
+                <div class="project-card glass-card">
+                    <div class="project-info">
+                        <h3>n8n Automation Server</h3>
+                        <p>Provisioned Linux VM running self-hosted n8n workflows. Configured networking, firewall, SSH access, and external API integrations.</p>
+                        <div class="project-tech">
+                            <span>Linux</span>
+                            <span>Ubuntu</span>
+                            <span>Azure VM</span>
+                            <span>n8n</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills" style="padding: 5rem 0;">
+            <div class="container">
+                <div class="section-title">
+                    <span class="subtitle">Expertise</span>
+                    <h2>Technical Skills</h2>
+                </div>
+                <div class="projects-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+                    <div class="project-card glass-card" style="padding: 2rem;">
+                        <h3 style="margin-bottom: 1rem;">Web</h3>
+                        <div class="project-tech">
+                            <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React</span><span>Node.js</span><span>Express.js</span><span>REST APIs</span><span>WordPress</span><span>Astro</span><span>Tailwind CSS</span>
+                        </div>
+                    </div>
+                    <div class="project-card glass-card" style="padding: 2rem;">
+                        <h3 style="margin-bottom: 1rem;">Backend &amp; Database</h3>
+                        <div class="project-tech">
+                            <span>MongoDB</span><span>SQL</span><span>Drizzle ORM</span><span>JWT Auth</span>
+                        </div>
+                    </div>
+                    <div class="project-card glass-card" style="padding: 2rem;">
+                        <h3 style="margin-bottom: 1rem;">Mobile</h3>
+                        <div class="project-tech">
+                            <span>Kotlin</span><span>Android</span><span>Android Studio</span><span>Room</span><span>Coroutines</span><span>CameraX</span>
+                        </div>
+                    </div>
+                    <div class="project-card glass-card" style="padding: 2rem;">
+                        <h3 style="margin-bottom: 1rem;">Automation &amp; AI</h3>
+                        <div class="project-tech">
+                            <span>n8n</span><span>LLM Integration</span><span>ChatGPT</span><span>GitHub Copilot</span><span>AI-Assisted Dev</span>
+                        </div>
+                    </div>
+                    <div class="project-card glass-card" style="padding: 2rem;">
+                        <h3 style="margin-bottom: 1rem;">Infrastructure</h3>
+                        <div class="project-tech">
+                            <span>Linux</span><span>Ubuntu</span><span>Azure VM</span><span>Git</span><span>GitHub</span><span>Vercel</span><span>Cloudflare</span><span>Wrangler</span><span>SSH</span>
+                        </div>
+                    </div>
+                    <div class="project-card glass-card" style="padding: 2rem;">
+                        <h3 style="margin-bottom: 1rem;">Languages</h3>
+                        <div class="project-tech">
+                            <span>Python</span><span>C++</span><span>C</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Engineering Approach Section -->
+        <section id="approach" class="approach" style="padding: 5rem 0;">
+            <div class="container">
+                <div class="section-title">
+                    <span class="subtitle">My Philosophy</span>
+                    <h2>Engineering Approach</h2>
+                </div>
+                <div class="projects-grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
+                    <div class="project-card glass-card" style="padding: 2rem;">
+                        <h3>Build</h3>
+                        <p style="margin-top: 1rem;">I learn by building complete applications and systems.</p>
+                    </div>
+                    <div class="project-card glass-card" style="padding: 2rem;">
+                        <h3>Understand</h3>
+                        <p style="margin-top: 1rem;">AI tools can accelerate development, but I still need to understand the code and decisions behind it.</p>
+                    </div>
+                    <div class="project-card glass-card" style="padding: 2rem;">
+                        <h3>Ship</h3>
+                        <p style="margin-top: 1rem;">I like taking projects beyond local development into deployment, APIs, databases and infrastructure.</p>
+                    </div>
+                    <div class="project-card glass-card" style="padding: 2rem;">
+                        <h3>Iterate</h3>
+                        <p style="margin-top: 1rem;">Every project exposes gaps in my knowledge and gives me something to improve.</p>
                     </div>
                 </div>
             </div>
@@ -378,12 +603,14 @@ This is the primary version of the portfolio with full features and styling.
     <footer>
         <div class="footer-content">
             <div class="footer-logo">
-                <span>Crafting Dreams</span>
+                <span>Mittul Dall</span>
             </div>
             <div class="footer-links">
                 <a href="#home">Home</a>
                 <a href="#about">About</a>
+                <a href="#experience">Experience</a>
                 <a href="#projects">Projects</a>
+                <a href="#approach">Approach</a>
                 <a href="#contact">Contact</a>
             </div>
             <div class="footer-social">
@@ -391,10 +618,6 @@ This is the primary version of the portfolio with full features and styling.
                         class="fab fa-github"></i></a>
                 <a href="https://www.linkedin.com/in/immittul" target="_blank" rel="noopener noreferrer"><i
                         class="fab fa-linkedin"></i></a>
-                <a href="https://x.com/immittul?t=PJbpidlW1fuesGk-Flp80w&s=35" target="_blank"
-                    rel="noopener noreferrer"><i class="fab fa-twitter"></i></a>
-                <a href="https://www.instagram.com/immittul/?igsh=eGRlY3hwYmtneWR5#" target="_blank"
-                    rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
             </div>
         </div>
         <div class="footer-bottom">
@@ -406,7 +629,7 @@ This is the primary version of the portfolio with full features and styling.
     <div class="custom-cursor"></div>
 
     <!-- Scripts -->
-    <script src="script.js"></script>
+    <script src="assets/js/script.js"></script>
 </body>
 
 </html>
